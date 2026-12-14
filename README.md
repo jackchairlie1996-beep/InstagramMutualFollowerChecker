@@ -81,7 +81,7 @@ Get mutual followers between multiple Instagram accounts.
 **Request:**
 ```json
 {
-  "usernames": ["username1", "username2", "username3"]
+  "usernames": ["katlego_kere", "moooosshhaaa", "username3"]
 }
 ```
 
